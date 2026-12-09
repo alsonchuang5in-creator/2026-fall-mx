@@ -1,5 +1,10 @@
+body {
+  background-color:rgb(255, 182, 193);
+}
 
-
+footer {
+  background-color: plum;
+}
 
 .play-circle {
     display: block;
